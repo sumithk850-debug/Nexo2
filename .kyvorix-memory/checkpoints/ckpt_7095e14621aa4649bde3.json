@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "checkpointId": "ckpt_7095e14621aa4649bde3",
+  "taskType": "chat",
+  "cycle": 1,
+  "maxCycles": 10,
+  "goalSummary": "Continue exactly from where your previous response stopped. Return only the remaining response, without repeating any earlier text, status marker, or task summary.",
+  "completedWork": "Streamed output so far (45 chars). Tail:\n[READING FILE] package.json\n\n<kyvorix-summary",
+  "pendingSteps": [
+    "Continue seamlessly from partialOutputTail and complete all remaining deliverables."
+  ],
+  "partialOutputTail": "[READING FILE] package.json\n\n<kyvorix-summary",
+  "progressHash": "fc2dc427498906fc",
+  "createdAt": "2026-12-27T16:10:25.533Z",
+  "expiresAt": "2026-12-28T16:10:25.533Z"
+}
